@@ -1,0 +1,578 @@
+/* Admin styles for yw wc toolkit. Compiled from scss/yw-wc-toolkit-admin.scss */
+
+.yw-wc-toolkit-settings {
+	--yw-accent: var(--wp-admin-theme-color, #7f54b3);
+	--yw-accent-dark: var(--wp-admin-theme-color-darker-10, #6a4692);
+	--yw-accent-tint: rgba(127, 84, 179, 0.1);
+	--yw-border: #e2e4e7;
+	--yw-muted: #646970;
+	--yw-stripe: #f6f7f7;
+	max-width: 1240px;
+}
+
+@supports ( background: color-mix( in srgb, red, blue ) ) {
+	.yw-wc-toolkit-settings {
+		--yw-accent-tint: color-mix( in srgb, var(--yw-accent) 12%, white );
+	}
+}
+
+.yw-wc-toolkit-settings h1 {
+	font-weight: 600;
+	margin-bottom: 2px;
+}
+
+.yw-wc-toolkit-settings .yw-wc-toolkit-subtitle {
+	margin-top: 0;
+	color: var(--yw-muted);
+	font-size: 14px;
+}
+
+/* Layout: sidebar navigation on the left, the active tab's content on the right */
+.yw-wc-toolkit-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: 24px;
+	margin-top: 20px;
+}
+
+.yw-wc-toolkit-sidebar {
+	position: sticky;
+	top: 48px;
+	display: flex;
+	flex: 0 0 250px;
+	flex-direction: column;
+	box-sizing: border-box;
+	gap: 2px;
+	padding: 8px;
+	background: #fff;
+	border: 1px solid var(--yw-border);
+	border-radius: 8px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.yw-wc-toolkit-sidebar__link {
+	display: flex;
+	align-items: center;
+	padding: 9px 12px;
+	font-size: 13px;
+	line-height: 1.4;
+	color: #3c434a;
+	text-decoration: none;
+	border-radius: 6px;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.yw-wc-toolkit-sidebar__link:hover,
+.yw-wc-toolkit-sidebar__link:focus {
+	background: var(--yw-stripe);
+	color: #1d2327;
+	box-shadow: none;
+}
+
+.yw-wc-toolkit-sidebar__link.is-active,
+.yw-wc-toolkit-sidebar__link.is-active:hover,
+.yw-wc-toolkit-sidebar__link.is-active:focus {
+	background: var(--yw-accent-tint);
+	color: var(--yw-accent-dark);
+	font-weight: 600;
+}
+
+.yw-wc-toolkit-sidebar .yw-wc-toolkit-icon {
+	flex-shrink: 0;
+	margin-right: 10px;
+}
+
+.yw-wc-toolkit-content {
+	flex: 1;
+	min-width: 0;
+}
+
+@media ( max-width: 960px ) {
+	.yw-wc-toolkit-layout {
+		flex-direction: column;
+	}
+
+	.yw-wc-toolkit-sidebar {
+		position: static;
+		flex: none;
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	.yw-wc-toolkit-content {
+		width: 100%;
+	}
+}
+
+/* Icons: kept only where they're meaningfully distinct per module (tab bar,
+   Overview list) — individual settings fields don't get one, since most
+   field types share a generic icon and a row of near-identical icons reads
+   as noise rather than a cue. */
+.yw-wc-toolkit-icon {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	line-height: 16px;
+	vertical-align: -3px;
+	margin-right: 6px;
+	color: inherit;
+}
+
+.yw-wc-toolkit-overview-table .yw-wc-toolkit-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 26px;
+	height: 26px;
+	margin-right: 14px;
+	border-radius: 50%;
+	background: var(--yw-accent-tint);
+	color: var(--yw-accent-dark);
+	vertical-align: middle;
+	font-size: 15px;
+}
+
+/* Every top-level form (main settings + each module's "extra action" form,
+   e.g. CSV export / test email) becomes its own card — consistent framing
+   without needing a wrapper element around each one. */
+.yw-wc-toolkit-content > form {
+	background: #fff;
+	border: 1px solid var(--yw-border);
+	border-top: 3px solid var(--yw-accent);
+	border-radius: 8px;
+	padding: 24px;
+	margin-bottom: 1.5em;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.yw-wc-toolkit-content > h2 {
+	font-size: 15px;
+	font-weight: 600;
+	margin: 0 0 0.75em;
+}
+
+.yw-wc-toolkit-content > h2 .dashicons {
+	color: var(--yw-accent);
+	margin-right: 6px;
+	vertical-align: -3px;
+}
+
+.yw-wc-toolkit-content > hr {
+	border: none;
+	border-top: 1px solid var(--yw-border);
+	margin: 0 0 1.5em;
+}
+
+.yw-wc-toolkit-settings .form-table {
+	margin-top: 0;
+	width: 100%;
+}
+
+.yw-wc-toolkit-settings .form-table th {
+	width: 240px;
+	font-weight: 500;
+	color: #1d2327;
+	padding: 20px 28px 14px 16px;
+	border-right: 1px solid var(--yw-border);
+}
+
+.yw-wc-toolkit-settings .form-table td {
+	padding: 14px 16px 14px 24px;
+}
+
+.yw-wc-toolkit-settings .form-table input.regular-text,
+.yw-wc-toolkit-settings .form-table textarea.large-text {
+	max-width: 420px;
+}
+
+/* Settings-API rows carry their own zebra class (so hidden rows don't break the
+   alternation); the plain nth-child rule is only for hand-built tables. */
+.yw-wc-toolkit-settings .form-table tr:nth-child(odd):not(.yw-wc-toolkit-row),
+.yw-wc-toolkit-settings .form-table tr.yw-wc-toolkit-row--odd {
+	background: var(--yw-stripe);
+}
+
+.yw-wc-toolkit-settings .form-table tr.is-hidden {
+	display: none;
+}
+
+/* Each section is its own bordered block: a tinted header band with the
+   section's fields directly below it, and clear space between blocks. */
+.yw-wc-toolkit-content > form h2 {
+	margin: 36px 0 0;
+	padding: 12px 16px;
+	font-size: 14px;
+	font-weight: 600;
+	color: #1d2327;
+	background: var(--yw-accent-tint);
+	border: 1px solid var(--yw-border);
+	border-bottom: 0;
+	border-radius: 8px 8px 0 0;
+}
+
+.yw-wc-toolkit-content > form h2:first-of-type {
+	margin-top: 0;
+}
+
+.yw-wc-toolkit-content > form h2 + .form-table {
+	margin-bottom: 0;
+	overflow: hidden;
+	border: 1px solid var(--yw-border);
+	border-collapse: separate;
+	border-spacing: 0;
+	border-radius: 0 0 8px 8px;
+}
+
+.yw-wc-toolkit-content > form .submit {
+	margin-top: 28px;
+}
+
+.yw-wc-toolkit-settings .description {
+	color: var(--yw-muted);
+}
+
+.yw-wc-toolkit-autosave-status {
+	min-height: 20px;
+	margin: 16px 0 0;
+	color: var(--yw-muted);
+}
+
+.submit .yw-wc-toolkit-autosave-status {
+	display: inline-block;
+	min-height: 0;
+	margin: 0 0 0 12px;
+	vertical-align: middle;
+}
+
+.yw-wc-toolkit-autosave-status.is-saved {
+	color: #1a7f37;
+}
+
+.yw-wc-toolkit-autosave-status.is-error {
+	color: #d63638;
+}
+
+/* Overview table */
+.yw-wc-toolkit-overview-table {
+	border: 1px solid var(--yw-border);
+	box-shadow: none;
+	table-layout: fixed;
+}
+
+.yw-wc-toolkit-overview-table th {
+	font-weight: 600;
+}
+
+.yw-wc-toolkit-overview-table th,
+.yw-wc-toolkit-overview-table td {
+	padding: 14px 16px;
+}
+
+.yw-wc-toolkit-overview-table th:first-child,
+.yw-wc-toolkit-overview-table td:first-child {
+	width: 34%;
+}
+
+.yw-wc-toolkit-overview-table th:last-child,
+.yw-wc-toolkit-overview-table td:last-child {
+	width: 120px;
+}
+
+.yw-wc-toolkit-overview-table td {
+	vertical-align: middle;
+}
+
+.yw-wc-toolkit-overview-table tbody tr:nth-child(odd) {
+	background: var(--yw-stripe);
+}
+
+.yw-wc-toolkit-overview-table tbody tr:hover {
+	background: #fafafa;
+}
+
+/* Inputs: subtler borders, rounded corners, a visible focus ring in the
+   plugin's accent color instead of WP's default blue. */
+.yw-wc-toolkit-settings input[type="text"],
+.yw-wc-toolkit-settings input[type="number"],
+.yw-wc-toolkit-settings input[type="email"],
+.yw-wc-toolkit-settings input[type="date"],
+.yw-wc-toolkit-settings input[type="time"],
+.yw-wc-toolkit-settings select,
+.yw-wc-toolkit-settings textarea {
+	border-color: var(--yw-border);
+	border-radius: 4px;
+}
+
+.yw-wc-toolkit-settings input[type="text"]:focus,
+.yw-wc-toolkit-settings input[type="number"]:focus,
+.yw-wc-toolkit-settings input[type="email"]:focus,
+.yw-wc-toolkit-settings input[type="date"]:focus,
+.yw-wc-toolkit-settings input[type="time"]:focus,
+.yw-wc-toolkit-settings select:focus,
+.yw-wc-toolkit-settings textarea:focus {
+	border-color: var(--yw-accent);
+	box-shadow: 0 0 0 1px var(--yw-accent);
+}
+
+.yw-wc-toolkit-settings input[type="checkbox"],
+.yw-wc-toolkit-settings input[type="radio"] {
+	accent-color: var(--yw-accent);
+}
+
+.yw-wc-toolkit-settings input[type="color"] {
+	border: 1px solid var(--yw-border);
+	border-radius: 4px;
+	padding: 2px;
+	vertical-align: middle;
+}
+
+/* Plain boolean settings (module Enabled toggle, per-field checkboxes) get
+   a proper switch look, with a real (translatable) "On"/"Off" label next
+   to it — CSS only shows/hides whichever one matches the current state.
+   Left off multi-select lists and the inline "Transparent" checkbox next
+   to a color swatch, where a big switch per row would be more clutter
+   than clarity. */
+.yw-wc-toolkit-switch {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+}
+
+.yw-wc-toolkit-switch-label {
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+	display: none;
+}
+
+.yw-wc-toolkit-switch-label--off {
+	display: inline;
+	color: var(--yw-muted);
+}
+
+.yw-wc-toolkit-toggle:checked ~ .yw-wc-toolkit-switch-label--on {
+	display: inline;
+	color: var(--yw-accent-dark);
+}
+
+.yw-wc-toolkit-toggle:checked ~ .yw-wc-toolkit-switch-label--off {
+	display: none;
+}
+
+.yw-wc-toolkit-settings input.yw-wc-toolkit-toggle {
+	appearance: none;
+	-webkit-appearance: none;
+	position: relative;
+	width: 38px;
+	height: 22px;
+	margin: 0;
+	border-radius: 11px;
+	background: #ccd0d4;
+	border: none;
+	cursor: pointer;
+	vertical-align: middle;
+	transition: background-color 0.15s ease;
+}
+
+.yw-wc-toolkit-settings input.yw-wc-toolkit-toggle::before {
+	content: "";
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+	transition: transform 0.15s ease;
+}
+
+.yw-wc-toolkit-settings input.yw-wc-toolkit-toggle:checked {
+	background: var(--yw-accent);
+}
+
+.yw-wc-toolkit-settings input.yw-wc-toolkit-toggle:checked::before {
+	transform: translateX(16px);
+}
+
+.yw-wc-toolkit-settings input.yw-wc-toolkit-toggle:focus-visible {
+	outline: 2px solid var(--yw-accent);
+	outline-offset: 2px;
+}
+
+.yw-wc-toolkit-settings .button-primary {
+	background: var(--yw-accent);
+	border-color: var(--yw-accent-dark);
+}
+
+.yw-wc-toolkit-settings .button-primary:hover,
+.yw-wc-toolkit-settings .button-primary:focus {
+	background: var(--yw-accent-dark);
+	border-color: var(--yw-accent-dark);
+}
+
+.yw-wc-toolkit-settings .notice.inline {
+	margin: 0 0 1.5em;
+}
+
+/* Dashboard widget (lives on the main Dashboard, outside the settings page) */
+.yw-wc-toolkit-dashboard-widget {
+	--yw-accent: var(--wp-admin-theme-color, #7f54b3);
+	--yw-muted: #646970;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tiles {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+	gap: 10px;
+	margin-bottom: 18px;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 12px;
+	background: #f6f7f7;
+	border-left: 3px solid var(--yw-accent);
+	border-radius: 6px;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile__label {
+	font-size: 11px;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--yw-muted);
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile__value {
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: #1d2327;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile.is-warning {
+	border-left-color: #d63638;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile.is-warning .yw-wc-toolkit-tile__value {
+	color: #d63638;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile.is-link {
+	text-decoration: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile.is-link:hover, .yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile.is-link:focus {
+	background: #eef0f1;
+	box-shadow: none;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-tile.is-link:focus-visible {
+	outline: 2px solid var(--yw-accent);
+	outline-offset: 1px;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-chart__title {
+	margin: 0 0 10px;
+	font-weight: 600;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-chart__bars {
+	display: flex;
+	gap: 8px;
+	height: 110px;
+	padding-bottom: 20px;
+	box-sizing: border-box;
+	border-bottom: 1px solid #e2e4e7;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-chart__col {
+	position: relative;
+	display: flex;
+	flex: 1;
+	align-items: flex-end;
+	justify-content: center;
+	height: 100%;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-chart__bar {
+	display: block;
+	width: 100%;
+	background: var(--yw-accent);
+	border-radius: 3px 3px 0 0;
+	opacity: 0.35;
+	transition: opacity 0.15s ease;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-chart__col:hover .yw-wc-toolkit-chart__bar {
+	opacity: 0.7;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-chart__col.is-today .yw-wc-toolkit-chart__bar {
+	opacity: 1;
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-chart__label {
+	position: absolute;
+	bottom: -20px;
+	font-size: 11px;
+	color: var(--yw-muted);
+}
+
+.yw-wc-toolkit-dashboard-widget .yw-wc-toolkit-chart__col.is-today .yw-wc-toolkit-chart__label {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+/* Back-in-Stock subscriber list: status pills */
+.yw-wc-toolkit-status {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	white-space: nowrap;
+}
+
+.yw-wc-toolkit-status--waiting {
+	background: #e7f5ea;
+	color: #1e6b32;
+}
+
+.yw-wc-toolkit-status--pending {
+	background: #fff4d6;
+	color: #7a5600;
+}
+
+.yw-wc-toolkit-status--notified {
+	background: #eef0f3;
+	color: #50575e;
+}
+
+.yw-wc-toolkit-status--failed {
+	background: #fbe5e5;
+	color: #8a1f1f;
+}
+
+.yw-wc-toolkit-pro-box {
+	margin-top: 24px;
+	padding: 16px 20px;
+	background: var(--yw-accent-tint, rgba(127, 84, 179, 0.1));
+	border-left: 4px solid var(--yw-accent, #7f54b3);
+}
+
+.yw-wc-toolkit-pro-box h2 {
+	margin-top: 0;
+}
+
+.yw-wc-toolkit-pro-box__dismiss {
+	margin-left: 12px;
+}

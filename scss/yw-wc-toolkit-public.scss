@@ -1,0 +1,152 @@
+.yw-wc-toolkit-free-shipping-bar {
+	margin: 1em 0;
+	padding: 0.75em 1em;
+	border-radius: 4px;
+
+	&__message {
+		margin: 0 0 0.5em;
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+	}
+
+	&__track {
+		background: #e0e0e0;
+		border-radius: 4px;
+		height: 10px;
+		overflow: hidden;
+	}
+
+	&__fill {
+		background: #7cb342;
+		height: 100%;
+		transition: width 0.3s ease;
+	}
+}
+
+.yw-wc-toolkit-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-bottom: 0.5em;
+}
+
+.yw-wc-toolkit-badges--loop {
+	align-items: flex-end;
+	flex-direction: column;
+	margin: 0;
+	position: absolute;
+	right: 8px;
+	top: 8px;
+	z-index: 9;
+}
+
+.yw-wc-toolkit-badge {
+	background: #666;
+	border-radius: 3px;
+	color: #fff;
+	display: inline-block;
+	font-size: 0.75em;
+	font-weight: 600;
+	line-height: 1;
+	padding: 4px 8px;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+
+.yw-wc-toolkit-discount-badge {
+	background: #e53935;
+	border-radius: 3px;
+	color: #fff;
+	display: inline-block;
+	font-size: 0.85em;
+	font-weight: 600;
+	left: 0;
+	line-height: 1;
+	padding: 5px 8px;
+	position: absolute;
+	text-decoration: none;
+	top: 0;
+	z-index: 9;
+}
+
+.yw-wc-toolkit-sold-count {
+	color: #666;
+	font-size: 0.9em;
+}
+
+.yw-wc-toolkit-top-variations {
+	font-size: 0.9em;
+	list-style: disc;
+	margin: 0.5em 0 0.5em 1.2em;
+	padding: 0;
+}
+
+.yw-wc-toolkit-stock-countdown {
+	color: #e53935;
+	font-weight: 600;
+}
+
+.yw-wc-toolkit-stock-subscribe {
+	margin: 1em 0;
+
+	form {
+		align-items: center;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		margin-top: 0.5em;
+	}
+
+	input[type='email'] {
+		max-width: 260px;
+	}
+}
+
+.yw-wc-toolkit-stock-subscribe-message {
+	font-weight: 600;
+
+	&--success {
+		color: #2e7d32;
+	}
+
+	&--error {
+		color: #c62828;
+	}
+}
+
+.yw-wc-toolkit-checkout-fields {
+	margin-bottom: 1.5em;
+}
+
+.yw-wc-toolkit-checkout-fields-table th {
+	text-align: left;
+	white-space: nowrap;
+}
+
+/* Honeypot field of the back-in-stock form: invisible to people, tempting to bots. */
+.yw-wc-toolkit-hp {
+	position: absolute;
+	left: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+/* Product image in shop listings, wrapped so badges can be placed against the image itself. */
+.yw-wc-toolkit-media {
+	display: block;
+	position: relative;
+}
+
+/* Product page: badges above the title, side by side. */
+.yw-wc-toolkit-badges--single {
+	display: inline-flex;
+	margin: 0 6px 0.5em 0;
+	vertical-align: top;
+}
+
+.yw-wc-toolkit-badges--single .yw-wc-toolkit-discount-badge {
+	position: static;
+}

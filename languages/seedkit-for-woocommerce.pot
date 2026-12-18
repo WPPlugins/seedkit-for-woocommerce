@@ -1,0 +1,630 @@
+# Copyright (C) 2026 yourwebseed
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Seedkit for WooCommerce 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/seedkit-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-11T08:19:28+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: seedkit-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: seedkit-for-woocommerce.php
+#: admin/class-yw-wc-toolkit-settings-page.php:642
+msgid "Seedkit for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: seedkit-for-woocommerce.php
+msgid "https://yourwebseed.com/plugins/seedkit-for-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: seedkit-for-woocommerce.php
+msgid "Small WooCommerce utilities in one plugin, each behind its own switch: free-shipping progress bar, discount and stock badges, sold count, order limits, custom order statuses and a dashboard widget."
+msgstr ""
+
+#. Author of the plugin
+#: seedkit-for-woocommerce.php
+msgid "yourwebseed"
+msgstr ""
+
+#. Author URI of the plugin
+#: seedkit-for-woocommerce.php
+msgid "https://yourwebseed.com"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-admin.php:78
+msgid "Saving…"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-admin.php:79
+msgid "Saved"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-admin.php:80
+msgid "Setting saved"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-admin.php:81
+msgid "Could not save. Please try again."
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:106
+msgid "On"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:107
+msgid "Off"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:118
+#: admin/class-yw-wc-toolkit-settings-page.php:119
+msgid "Seedkit"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:136
+msgid "Settings"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:335
+msgid "Nothing available to select."
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:394
+msgid "Transparent"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:422
+msgid "name@example.com, name2@example.com"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:454
+msgid "Overview"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:519
+#: admin/class-yw-wc-toolkit-settings-page.php:581
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:526
+msgid "Unknown module."
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:590
+msgid "Unknown setting."
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:637
+msgid "Settings saved."
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:643
+msgid "Independent WooCommerce utilities — enable only what you need."
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:669
+msgid "No modules are registered yet."
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:678
+msgid "Module"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:679
+msgid "Description"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:680
+msgid "Enabled"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:719
+msgid "Auto-Cancel Unpaid Orders"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:720
+msgid "Hide Payment / Shipping Methods"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:721
+msgid "Auto-Apply Coupon"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:722
+msgid "Custom Checkout Fields"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:723
+msgid "CSV Order Export"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:724
+msgid "PDF Invoice Export"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:725
+msgid "Customer CSV Export"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:726
+msgid "Admin Digest Email"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:727
+msgid "Product Badges"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:728
+msgid "Back-in-Stock Notifications"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:729
+msgid "Customers Who Bought This"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:738
+msgid "More modules in Seedkit Pro"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:739
+msgid "The Pro add-on adds these modules to this page, with the same on/off switches:"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:742
+msgid "Learn more about Seedkit Pro"
+msgstr ""
+
+#: admin/class-yw-wc-toolkit-settings-page.php:743
+msgid "Don't show this again"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:212
+msgid "Position & size"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:214
+msgid "Position"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:218
+msgid "Top left"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:219
+msgid "Top right"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:220
+msgid "Bottom left"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:221
+msgid "Bottom right"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:223
+msgid "Corner of the product image in shop and category listings. Use different corners for the product badges and the discount badge, otherwise they overlap. On a single product page the badges appear above the product title."
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:227
+msgid "Distance from edge (px)"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:233
+msgid "Padding top/bottom (px)"
+msgstr ""
+
+#: inc/module/class-yw-wc-toolkit-module.php:239
+msgid "Padding left/right (px)"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-custom-order-statuses.php:33
+msgid "Custom Order Statuses"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-custom-order-statuses.php:37
+msgid "Adds extra order statuses (e.g. \"Awaiting Pickup\") to the ones WooCommerce ships with."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-custom-order-statuses.php:44
+msgid "Custom statuses"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-custom-order-statuses.php:47
+msgid "One status label per line, e.g. \"Awaiting Pickup\". Removing a line here does not change the status of orders already set to it — they simply show that (now unrecognized) status until manually changed."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:28
+msgid "Dashboard Widget"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:32
+msgid "A wp-admin dashboard widget showing today's orders and revenue, a 7-day revenue chart, and how many products are low on stock."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:38
+msgid "Sales"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:40
+msgid "Show today's order count"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:46
+msgid "Show today's revenue"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:52
+msgid "Count orders with status"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:59
+msgid "Show 7-day revenue chart"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:64
+msgid "Stock"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:66
+msgid "Show low-stock product count"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:73
+msgid "Low-stock threshold"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:76
+msgid "Counts published products/variations with stock management enabled and quantity at or below this."
+msgstr ""
+
+#. translators: %d: stock quantity threshold
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:137
+#, php-format
+msgid "Showing products with a low stock level (%d or fewer in stock, as set in the dashboard widget)."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:142
+msgid "Show all products"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:153
+msgid "Seedkit: Today"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:172
+msgid "Orders today"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:180
+msgid "Revenue today"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:191
+msgid "Low-stock products"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:244
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:251
+msgid "Revenue, last 7 days"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:247
+msgid "No orders in the last 7 days."
+msgstr ""
+
+#. translators: 1: weekday and day, 2: revenue (plain text), 3: order count
+#: modules/class-yw-wc-toolkit-module-dashboard-widget.php:257
+#, php-format
+msgid "%1$s: %2$s (%3$d orders)"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:28
+msgid "Discount Badge"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:32
+msgid "Replaces the default \"Sale!\" flash with a calculated \"-X%\" badge."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:38
+msgid "Badge"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:40
+msgid "Minimum discount to show"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:43
+msgid "Products discounted less than this keep WooCommerce's default \"Sale!\" badge instead."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:47
+msgid "Badge text"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:50
+msgid "Use {percent} as a placeholder for the calculated discount percentage. For variable products this is the highest discount among the variations."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:54
+msgid "Badge color"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:69
+msgid "Where the badge sits on the product image, in the shop and on the product page."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-discount-badge.php:94
+msgid "Your theme is a block theme. The badge replaces the \"Sale\" label in product grids (Product Collection block) and on single product pages. A grid that shows no product image has no place for the badge."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:28
+msgid "Free-Shipping Progress Bar"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:32
+msgid "\"Add X more for free shipping\" progress bar on the cart and/or checkout page."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:38
+msgid "Threshold & messages"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:40
+msgid "Free shipping threshold"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:43
+msgid "Cart subtotal at which the bar shows as \"reached\". Set this to match your actual free-shipping rule."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:47
+msgid "Show on"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:51
+msgid "Cart page only"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:52
+msgid "Checkout page only"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:53
+msgid "Cart and checkout"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:58
+msgid "Message (below threshold)"
+msgstr ""
+
+#. translators: %s is replaced with the remaining amount, formatted as currency.
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:61
+msgid "Add {amount} more to get free shipping!"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:62
+msgid "Use {amount} as a placeholder for the remaining amount."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:66
+msgid "Message (threshold reached)"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:68
+msgid "You've unlocked free shipping!"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:71
+msgid "Appearance"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:73
+msgid "Display style"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:77
+msgid "Progress bar + text"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:78
+msgid "Text only"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:84
+msgid "Bar color"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:87
+msgid "Color of the filled portion of the progress bar. Ignored in \"Text only\" mode."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:91
+msgid "Background color"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:94
+msgid "Background of the area around the message/bar."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:98
+msgid "Show border"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:105
+msgid "Border color"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:108
+msgid "Only used when \"Show border\" is checked."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:112
+#: modules/class-yw-wc-toolkit-module-stock-countdown.php:62
+msgid "Text color"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:233
+msgid "Whether the free-shipping bar is shown (false for an empty cart)."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:239
+msgid "How far the cart subtotal is towards the free-shipping threshold, 0 to 100."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-free-shipping-bar.php:245
+msgid "The message to show, as HTML (the remaining amount is formatted as a price)."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:29
+msgid "Minimum / Maximum Order Amount"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:33
+msgid "Blocks checkout unless the cart subtotal is within a configured minimum/maximum range."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:39
+msgid "Minimum order"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:41
+msgid "Enforce a minimum order amount"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:48
+msgid "Minimum order amount"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:55
+msgid "Minimum-order message"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:57
+msgid "A minimum order of {amount} is required to check out."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:58
+msgid "Use {amount} as a placeholder for the configured minimum, formatted as currency."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:61
+msgid "Maximum order"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:63
+msgid "Enforce a maximum order amount"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:70
+msgid "Maximum order amount"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:77
+msgid "Maximum-order message"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:79
+msgid "Orders are limited to a maximum of {amount}. Please contact us for larger orders."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-min-max-order.php:80
+msgid "Use {amount} as a placeholder for the configured maximum, formatted as currency."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:27
+msgid "Sold-Count Display"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:31
+msgid "Shows a \"X sold\" indicator on the product page, plus a best-performing variations list for variable products."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:37
+msgid "Sold count"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:39
+msgid "Minimum sales to show"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:42
+msgid "Avoids showing \"0 sold\" on brand new products."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:46
+msgid "Sold-count text"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:48
+msgid "{count} sold"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:49
+msgid "Use {count} as a placeholder for the sold quantity."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:52
+msgid "Best-performing variations"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:54
+msgid "Show best-performing variations"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:61
+msgid "Variations to list"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:68
+msgid "Variation line text"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:70
+msgid "{name}: {qty} sold"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-sold-count.php:71
+msgid "Use {name} and {qty} as placeholders."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-stock-countdown.php:37
+msgid "Stock Countdown"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-stock-countdown.php:41
+msgid "Shows \"Only X left in stock!\" on the product page once quantity drops to or below a threshold."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-stock-countdown.php:48
+msgid "Show when stock is at or below"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-stock-countdown.php:51
+msgid "Keeps the message from showing for healthy stock levels, e.g. \"47 left\" isn't urgent."
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-stock-countdown.php:55
+msgid "Message"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-stock-countdown.php:57
+msgid "Only {qty} left in stock!"
+msgstr ""
+
+#: modules/class-yw-wc-toolkit-module-stock-countdown.php:58
+msgid "Use {qty} as a placeholder for the remaining quantity."
+msgstr ""
+
+#: seedkit-for-woocommerce.php:89
+msgid "Seedkit for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
